@@ -1,5 +1,7 @@
 ## AI review decorators
 
+This model can be use for hand writing tasks, where user can adjust coding skills with function decorators AI review commentaries. It uses NVIDIA free tier AI models.
+
 There are used two NVIDIA free tier models: MODEL = ["nvidia/nemotron-3-ultra-550b-a55b", "nvidia/nemotron-3.5-bolt-e4b"], which can be adjusted on ai_review.py module (simply by changind the number for string extraction from lists, 0 & 1)
 
 Before usage, set the .env folder with nvidia api key (NVIDIA_API_KEY).
