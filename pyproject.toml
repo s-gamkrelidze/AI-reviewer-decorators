@@ -1,0 +1,25 @@
+[project]
+name = "ai-eng-simple"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "s-gamkrelidze", email = "shalva.gamkrelidze@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "matplotlib>=3.10.0",
+    "openai>=3.66.0",
+    "pandas>=2.2.0",
+    "python-dotenv>=1.2.4",
+    "seaborn>=0.13.0",
+]
+
+[project.scripts]
+ai-eng-simple = "ai_eng_simple:main"
+ai-eng-visualize = "ai_eng_simple.visualization:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
